@@ -1,0 +1,8 @@
+101,Lahore,Karachi,PIA,09:30,11:15,1.75,18000,Scheduled
+102,Karachi,Islamabad,AirBlue,10:00,12:00,2.00,22000,Scheduled
+103,Islamabad,Lahore,SereneAir,08:15,09:30,1.25,16000,Delayed
+104,Lahore,Quetta,PIA,13:00,14:30,1.50,19500,Scheduled
+105,Karachi,Multan,AirSial,15:20,16:50,1.50,17500,Cancelled
+106,Multan,Islamabad,PIA,07:45,09:15,1.50,15000,Scheduled
+107,Quetta,Karachi,AirBlue,17:00,18:30,1.50,20000,Delayed
+108,Islamabad,Karachi,SereneAir,20:00,22:00,2.00,23000,Scheduled
